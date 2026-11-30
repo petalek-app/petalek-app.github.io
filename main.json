@@ -1,0 +1,13 @@
+{
+    "apps": [
+        {
+            "id": "Max",
+            "name": "MAX",
+            "version": "26.17.3",
+            "iconUrl": "https://petalek-app.github.io/max/icon.png",
+            "source": "app_store_duplicate",
+            "searchKeywords": ["макс", "мах", "messanger", "мессенджер"],
+            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+        }
+    ]
+}
