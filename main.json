@@ -1,12 +1,48 @@
 {
     "apps": [
         {
+            "id": "Avito",
+            "name": "Авито",
+            "version": "230.1",
+            "iconUrl": "https://petalek-app.github.io/avito/icon.png",
+            "source": "app_store_duplicate",
+            "searchKeywords": ["Avito", "Авито", "Объявление", "Объявления"],
+            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+        },
+        {
             "id": "Max",
             "name": "MAX",
             "version": "26.17.3",
             "iconUrl": "https://petalek-app.github.io/max/icon.png",
             "source": "app_store_duplicate",
             "searchKeywords": ["макс", "мах", "messanger", "мессенджер"],
+            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+        },
+        {
+            "id": "Vk",
+            "name": "ВКонтакте",
+            "version": "1.0.5",
+            "iconUrl": "https://petalek-app.github.io/vk/icon.png",
+            "source": "app_store_duplicate",
+            "searchKeywords": ["ВК", "VK", "ВКонтакте", "messanger", "мессенджер", "соцсеть"],
+            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+        },
+        {
+            "id": "Sber",
+            "name": "Сбер",
+            "version": "16.13.0",
+            "iconUrl": "https://petalek-app.github.io/sber/icon.png",
+            "source": "app_store_duplicate",
+            "searchKeywords": ["Сбер", "Sber", "Банк"],
+            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+        },
+        {
+            "id": "T-bank",
+            "name": "Т-Банк",
+            "version": "0.0.0",
+            "iconUrl": "https://petalek-app.github.io/t-bank/icon.png",
+            "source": "app_store_duplicate",
+            "searchKeywords": ["Т", "T", "Банк", "Тинькофф", "Tinkoff", "Т Банк", "Т-Банк", "T bank", "T-bank"],
             "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
         }
     ]
