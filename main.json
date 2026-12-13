@@ -35,15 +35,6 @@
             "source": "app_store_duplicate",
             "searchKeywords": ["Сбер", "Sber", "Банк"],
             "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
-        },
-        {
-            "id": "T-bank",
-            "name": "Т-Банк",
-            "version": "0.0.0",
-            "iconUrl": "https://petalek-app.github.io/t-bank/icon.png",
-            "source": "app_store_duplicate",
-            "searchKeywords": ["Т", "T", "Банк", "Тинькофф", "Tinkoff", "Т Банк", "Т-Банк", "T bank", "T-bank"],
-            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
         }
     ]
 }

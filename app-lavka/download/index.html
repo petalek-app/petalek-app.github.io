@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Вставьте в content готовую ссылку itms-services://… или HTTPS-адрес OTA-манифеста. -->
+  <meta name="app-lavka-install-url" content="itms-services://?action=download-manifest&amp;url=https://petalek-app.github.io/app-lavka/manifest.plist.xml">
+  <meta name="theme-color" content="#f5faff">
+  <meta name="description" content="Установка App Лавки для iOS 15 и выше.">
+  <title>Установить App Лавку</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <h1 class="wordmark"><img src="assets/app-icon.png" width="32" height="32" alt="">App Лавка</h1>
+    </div>
+  </header>
+  <main aria-label="App Лавка">
+    <div class="hero">
+      <div class="illustration" role="img" aria-label="Синяя иконка App Лавки на слоях матового стекла">
+        <div class="orbit"></div>
+        <div class="icon-stack">
+          <div class="glass glass-back"></div>
+          <div class="glass glass-middle"></div>
+          <div class="icon-face"><img src="assets/app-lavka.jpg" width="720" height="720" alt=""></div>
+        </div>
+        <div class="satellite search-tile" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m15.6 15.6 4.7 4.7"/></svg>
+        </div>
+        <div class="satellite download-tile" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+        </div>
+      </div>
+      <button class="install" id="install" type="button" aria-describedby="compatibility" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3.5v11m-4.5-4.4 4.5 4.5 4.5-4.5M4.5 15v3.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V15"/>
+        </svg>
+        Установить App Лавку
+      </button>
+      <p id="compatibility">iOS 15 и выше</p>
+      <noscript><p>Для запуска установки включите JavaScript в браузере.</p></noscript>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <img src="assets/app-icon.png" width="22" height="22" alt="">
+    <span>App Лавка</span>
+  </footer>
+  <dialog id="install-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-text">
+    <h2 id="dialog-title">Установка App Лавки</h2>
+    <p id="dialog-text">Ссылка на установку пока не опубликована.</p>
+    <form method="dialog"><button type="submit" autofocus>Понятно</button></form>
+  </dialog>
+</body>
+</html>
