@@ -7,7 +7,7 @@
             "iconUrl": "https://petalek-app.github.io/avito/icon.png",
             "source": "app_store_duplicate",
             "searchKeywords": ["Avito", "Авито", "Объявление", "Объявления"],
-            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+            "otaManifestUrl": "https://petalek-app.github.io/avito/manifest.plist.xml"
         },
         {
             "id": "Max",
@@ -25,7 +25,7 @@
             "iconUrl": "https://petalek-app.github.io/vk/icon.png",
             "source": "app_store_duplicate",
             "searchKeywords": ["ВК", "VK", "ВКонтакте", "messanger", "мессенджер", "соцсеть"],
-            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+            "otaManifestUrl": "https://petalek-app.github.io/vk/manifest.plist.xml"
         },
         {
             "id": "Sber",
@@ -34,7 +34,7 @@
             "iconUrl": "https://petalek-app.github.io/sber/icon.png",
             "source": "app_store_duplicate",
             "searchKeywords": ["Сбер", "Sber", "Банк"],
-            "otaManifestUrl": "https://petalek-app.github.io/max/manifest.plist.xml"
+            "otaManifestUrl": "https://petalek-app.github.io/sber/manifest.plist.xml"
         }
     ]
 }
